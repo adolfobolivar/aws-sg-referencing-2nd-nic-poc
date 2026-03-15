@@ -3,7 +3,8 @@ secrets.yaml
 
 # Terraform state and cache
 .terraform/
-.terraform.lock.hcl
+# .terraform.lock.hcl is intentionally committed so all contributors
+# and CI runs use the exact same provider versions (Terraform recommendation)
 terraform.tfstate
 terraform.tfstate.backup
 *.tfstate
